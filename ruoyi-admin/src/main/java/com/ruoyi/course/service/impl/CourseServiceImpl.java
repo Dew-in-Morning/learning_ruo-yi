@@ -12,7 +12,7 @@ import com.ruoyi.course.service.ICourseService;
  * 课程管理Service业务层处理
  * 
  * @author lieyan
- * @date 2025-08-28
+ * @date 2025-09-06
  */
 @Service
 public class CourseServiceImpl implements ICourseService 

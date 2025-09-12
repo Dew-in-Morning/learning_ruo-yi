@@ -25,7 +25,7 @@ import com.ruoyi.common.core.page.TableDataInfo;
  * 课程管理Controller
  * 
  * @author lieyan
- * @date 2025-08-28
+ * @date 2025-09-06
  */
 @RestController
 @RequestMapping("/course/course")

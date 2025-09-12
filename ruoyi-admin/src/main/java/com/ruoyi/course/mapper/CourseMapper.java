@@ -7,7 +7,7 @@ import com.ruoyi.course.domain.Course;
  * 课程管理Mapper接口
  * 
  * @author lieyan
- * @date 2025-08-28
+ * @date 2025-09-06
  */
 public interface CourseMapper 
 {

@@ -9,7 +9,7 @@ import com.ruoyi.common.core.domain.BaseEntity;
  * 课程管理对象 tb_course
  * 
  * @author lieyan
- * @date 2025-08-28
+ * @date 2025-09-06
  */
 public class Course extends BaseEntity
 {
